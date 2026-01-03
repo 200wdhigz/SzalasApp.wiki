@@ -371,7 +371,7 @@ Importujesz plik z:
 
 **Struktura:**
 ```
-szalas-app.appspot.com/
+szalas-app/
   sprzet/
     namiot_01/
       photo1.jpg

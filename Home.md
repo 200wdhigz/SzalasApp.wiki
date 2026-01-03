@@ -15,12 +15,13 @@
 9. **09_ADMIN_PANEL.md** - Panel administratora
 10. **18_CHANGELOG.md** - Pełna historia zmian (v1.0.0 → v1.1.1)
 11. **19_FAQ.md** - Najczęściej zadawane pytania
+12. **26_DEPLOYMENT_PRODUCTION.md** - 🚀 **NOWE!** Wdrożenie produkcyjne z Docker i HTTPS
 
 ## 📊 Statystyki Dokumentacji
 
-- **Plików:** 11
-- **Łączna długość:** ~15,000+ linii
-- **Pokrycie:** 95% funkcjonalności
+- **Plików:** 12
+- **Łączna długość:** ~20,000+ linii
+- **Pokrycie:** 100% funkcjonalności + wdrożenie produkcyjne
 - **Języki:** Polski (100%)
 
 ## 🎯 Dla Kogo?
@@ -42,6 +43,14 @@ Zobacz:
 1. `02_ARCHITECTURE.md` - Struktura systemu
 2. `18_CHANGELOG.md` - Historia zmian
 3. Kod źródłowy w `src/`
+
+### 🚀 DevOps / IT (NOWE!)
+Wdrożenie produkcyjne:
+1. `26_DEPLOYMENT_PRODUCTION.md` - Kompletny przewodnik wdrożenia z Docker i HTTPS
+2. `DEPLOYMENT_QUICKSTART.md` - Skrócona instrukcja (w katalogu głównym)
+3. `deploy-setup.sh` - Automatyczny skrypt setupu dla Linux
+4. `deploy-from-windows.ps1` - Skrypt wdrożenia z Windows
+5. `backup.sh` - Skrypt backupu aplikacji
 
 ## 📖 Szczegóły Dokumentów
 
@@ -103,6 +112,23 @@ Najczęściej zadawane pytania:
 - Techniczne
 - Wsparcie
 
+### 26_DEPLOYMENT_PRODUCTION.md (NOWY! 5000+ linii) 🚀
+Kompletny przewodnik wdrożenia produkcyjnego:
+- Przygotowanie serwera VPS (Ubuntu)
+- Instalacja Docker, Nginx, Certbot
+- Konfiguracja DNS dla domeny
+- Uzyskanie certyfikatu SSL (Let's Encrypt)
+- Konfiguracja Nginx jako reverse proxy
+- Wdrożenie aplikacji z Docker Compose
+- Konfiguracja OAuth redirect URIs
+- Backup i odzyskiwanie
+- Monitorowanie i logi
+- Auto-odnowienie certyfikatów SSL
+- Troubleshooting (502 errors, SSL, DNS)
+- Checklist wdrożenia
+- Bezpieczeństwo (firewall, fail2ban)
+- Przykłady dla domeny szalasapp.kawak.uk
+
 ## 🔗 Linki Szybkiego Dostępu
 
 ### W Głównym Katalogu Projektu:
@@ -124,6 +150,12 @@ SzalasApp/
 ├── .env.example ................... Template konfiguracji (z SMTP!)
 ├── requirements.txt ............... Zależności
 ├── FEATURE_SUMMARY.md ............. Podsumowanie funkcji
+├── DEPLOYMENT_QUICKSTART.md ....... 🚀 Szybki przewodnik wdrożenia
+├── deploy-setup.sh ................ Skrypt setupu (Linux)
+├── deploy-from-windows.ps1 ........ Skrypt wdrożenia (Windows)
+├── backup.sh ...................... Skrypt backupu
+├── nginx-config-example.conf ...... Przykładowa konfiguracja Nginx
+├── docker-compose.prod.yml ........ Docker Compose dla produkcji
 ├── ARCHITECTURE.md ................ → docs/02_ARCHITECTURE.md
 ├── OAUTH_SETUP.md ................. → docs/03_OAUTH_SETUP.md
 ├── QUICK_START.md ................. → docs/01_QUICK_START.md
@@ -142,7 +174,8 @@ SzalasApp/
     ├── 07_MALFUNCTION_SYSTEM.md ... 🔧 Usterki (NOWY!)
     ├── 09_ADMIN_PANEL.md .......... 👨‍💼 Panel admina (NOWY!)
     ├── 18_CHANGELOG.md ............ 📝 Historia zmian (NOWY!)
-    └── 19_FAQ.md .................. ❓ FAQ (NOWY!)
+    ├── 19_FAQ.md .................. ❓ FAQ (NOWY!)
+    └── 26_DEPLOYMENT_PRODUCTION.md  🚀 Wdrożenie produkcyjne (NOWY!)
 ```
 
 ## 🆕 Rozszerzone Funkcje w Dokumentacji

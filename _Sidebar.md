@@ -24,6 +24,8 @@
 ### 🚀 Deployment
 * [Instalacja](Installation)
 * [Docker](Docker-Deployment)
+* [Deployment Produkcyjny](Deployment-Production)
+* [NPM Deployment](NPM-Deployment-Index) ⭐
 * [Monitoring](Monitoring-and-Logs)
 
 ### 🔌 Integracje
@@ -45,4 +47,4 @@
 
 ---
 
-**v1.1.1** | [GitHub](https://github.com/200wdhigz/SzalasApp)
+**v1.2.0** | [GitHub](https://github.com/200wdhigz/SzalasApp)
