@@ -28,8 +28,7 @@ Format: 	ype: krótki opis
 - ix: - Bugfix
 - docs: - Dokumentacja
 - style: - Formatowanie
-- 
-efactor: - Refaktoring
+- efactor: - Refaktoring
 - 	est: - Testy
 ## Code Review
 Każdy PR wymaga:

@@ -47,4 +47,4 @@
 
 ---
 
-**v1.2.0** | [GitHub](https://github.com/200wdhigz/SzalasApp)
+[Repo](https://github.com/200wdhigz/SzalasApp)
